@@ -62,6 +62,7 @@ payload:
 - DOMAIN-SUFFIX,claudeusercontent.com
 - DOMAIN-SUFFIX,intercom-messenger.com
 - DOMAIN-SUFFIX,intercomassets.com
+- DOMAIN-SUFFIX,sift.com
 - DOMAIN-SUFFIX,siftscience.com
 - DOMAIN-SUFFIX,statsigapi.net
 - DOMAIN-SUFFIX,withpersona.com
