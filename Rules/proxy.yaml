@@ -245,7 +245,6 @@ payload:
 
 # Apple
 - DOMAIN-SUFFIX,testflight.apple.com
-- DOMAIN-SUFFIX,ess.apple.com
 - DOMAIN-SUFFIX,podcasts.apple.com
 - DOMAIN-SUFFIX,bookkeeper.itunes.apple.com
 
